@@ -1,5 +1,10 @@
 # AURELIA — An Open-World Adventure
 
+[![make.fun bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/qinsj1/aurelia-open-world/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/qinsj1/aurelia-open-world/reward.svg)
+
+
 A complete open-world action RPG that runs in the browser with no libraries,
 no assets and no network requests — every sprite is vector-drawn on canvas at
 runtime. Built for the make.fun bounty **"Make the best open world game"**.
